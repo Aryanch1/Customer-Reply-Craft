@@ -7,3 +7,5 @@ Writes polite, clear replies to common customer messages for a small business: p
 Use the `/customer-reply-craft` command followed by the details the skill needs, or say "Write a reply to this customer" or "How do I answer this price question".
 
 Created by Aryanmouli Cherupalli.
+
+A Claude skill by Aryanmouli Cherupalli.
